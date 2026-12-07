@@ -17,5 +17,5 @@ Aplicación web Full Stack desacoplada desarrollada con **Vue 3** en el Front-En
 
 ## Enlaces Públicos
 
-- **Front-End (GitHub Pages):** Pendiente
-- **Back-End (API REST):** Pendiente
+- **Front-End (GitHub Pages):** https://carlos213-arch.github.io/agenda-contactos-fullstack/
+- **Back-End (API REST):** https://api-agenda-carlos.alwaysdata.net/api
